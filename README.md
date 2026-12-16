@@ -17,7 +17,7 @@ I've spent the past 5+ years building large-scale, mission-critical web systems 
 
 ## What I bring
 
-- **Backend & architecture** — .NET 6, .NET 8 and .NET 9 services with Clean Architecture, CQRS/MediatR, Dapper and EF Core, including customer-acquisition and scheduling flows in production.
+- **Backend & architecture** — .NET APIs with Clean Architecture, CQRS/MediatR, Dapper and EF Core, including customer-acquisition and scheduling flows in production.
 - **Frontend modernization** — Angular v14 to v22 (Signals, standalone), hybrid SSR/SSG/CSR rendering, Vitest migration, and Core Web Vitals and SEO performance.
 - **API security & resilience** — multi-scheme OAuth2/OIDC authentication, partitioned rate limiting, recursive input sanitization, SAST remediation (Veracode/SonarQube), and resilient enterprise integrations (Polly retries, OAuth2 token caching, circuit-breaker design).
 - **Technical leadership & quality** — hands-on technical reference for the customer-acquisition line: ADRs, GitFlow and branch policies, shift-left quality, release coordination across Architecture, Security and DevOps. Bulk migration automation with AST codemods and AI agents; BDD/Gherkin E2E suite (Playwright), xUnit tests and observability (Datadog, Serilog).
@@ -25,7 +25,7 @@ I've spent the past 5+ years building large-scale, mission-critical web systems 
 ## Core stack
 
 - **Languages:** C#, TypeScript, SQL, Python
-- **Backend:** .NET 6/8/9, ASP.NET Core, Clean Architecture, DDD, CQRS/MediatR, Dapper, EF Core, REST APIs
+- **Backend:** .NET 6–10, ASP.NET Core, Clean Architecture, DDD, CQRS/MediatR, Dapper, EF Core, REST APIs
 - **Frontend:** Angular (v14–v22), Signals, RxJS, NgRx, React, Tailwind CSS
 - **Data:** SQL Server, PostgreSQL, MongoDB, Redis
 - **Cloud & DevOps:** Azure (AKS, Key Vault, App Insights), AWS (ECS, S3, CloudFront), Docker, Kubernetes, NGINX, Azure DevOps, CI/CD
@@ -65,14 +65,14 @@ Senior Software Engineer · hands-on Tech Lead · Recife, Brasil · Remoto
 Há mais de 5 anos construo sistemas web de grande escala e missão crítica — ponta a ponta entre backends .NET e frontends Angular, de decisões de arquitetura e segurança de APIs a performance de frontend e entrega.
 
 **O que eu entrego**
-- **Backend & arquitetura** — serviços .NET 6, .NET 8 e .NET 9 com Clean Architecture, CQRS/MediatR, Dapper e EF Core, incluindo fluxos de aquisição de clientes e agendamento em produção.
+- **Backend & arquitetura** — APIs .NET com Clean Architecture, CQRS/MediatR, Dapper e EF Core, incluindo fluxos de aquisição de clientes e agendamento em produção.
 - **Modernização de frontend** — Angular v14 a v22 (Signals, standalone), renderização híbrida SSR/SSG/CSR, migração para Vitest e performance de Core Web Vitals e SEO.
 - **Segurança & resiliência de APIs** — autenticação multi-scheme OAuth2/OIDC, rate limiting particionado, sanitização recursiva de entrada, remediação SAST (Veracode/SonarQube) e integrações corporativas resilientes (retries com Polly, cache de token OAuth2, design de circuit breaker).
 - **Liderança técnica & qualidade** — referência técnica hands-on da frente de aquisição de clientes: ADRs, GitFlow e branch policies, shift-left de qualidade e coordenação de releases com Arquitetura, Segurança e DevOps. Automação de migrações em massa com codemods AST e agentes de IA; suíte E2E BDD/Gherkin (Playwright), testes xUnit e observabilidade (Datadog, Serilog).
 
 **Stack principal**
 - **Linguagens:** C#, TypeScript, SQL, Python
-- **Backend:** .NET 6/8/9, ASP.NET Core, Clean Architecture, DDD, CQRS/MediatR, Dapper, EF Core, REST APIs
+- **Backend:** .NET 6–10, ASP.NET Core, Clean Architecture, DDD, CQRS/MediatR, Dapper, EF Core, REST APIs
 - **Frontend:** Angular (v14–v22), Signals, RxJS, NgRx, React, Tailwind CSS
 - **Dados:** SQL Server, PostgreSQL, MongoDB, Redis
 - **Cloud & DevOps:** Azure (AKS, Key Vault, App Insights), AWS (ECS, S3, CloudFront), Docker, Kubernetes, NGINX, Azure DevOps, CI/CD
